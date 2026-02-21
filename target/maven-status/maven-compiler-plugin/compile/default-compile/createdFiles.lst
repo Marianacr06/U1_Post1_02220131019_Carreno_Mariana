@@ -1,0 +1,11 @@
+Refactored/VIPDiscount.class
+Refactored/EmailNotificationService.class
+Refactored/StandardDiscount.class
+Refactored/OrderService.class
+Refactored/Main.class
+Original/OrderManager.class
+Refactored/NotificationService.class
+Refactored/FileOrderRepository.class
+Refactored/DiscountStrategy.class
+Refactored/Order.class
+Refactored/OrderRepository.class

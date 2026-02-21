@@ -1,0 +1,11 @@
+/Users/marianacarrenorangel/NetBeansProjects/Solid_Refactoring/src/main/java/Original/OrderManager.java
+/Users/marianacarrenorangel/NetBeansProjects/Solid_Refactoring/src/main/java/Refactored/DiscountStrategy.java
+/Users/marianacarrenorangel/NetBeansProjects/Solid_Refactoring/src/main/java/Refactored/EmailNotificationService.java
+/Users/marianacarrenorangel/NetBeansProjects/Solid_Refactoring/src/main/java/Refactored/FileOrderRepository.java
+/Users/marianacarrenorangel/NetBeansProjects/Solid_Refactoring/src/main/java/Refactored/Main.java
+/Users/marianacarrenorangel/NetBeansProjects/Solid_Refactoring/src/main/java/Refactored/NotificationService.java
+/Users/marianacarrenorangel/NetBeansProjects/Solid_Refactoring/src/main/java/Refactored/Order.java
+/Users/marianacarrenorangel/NetBeansProjects/Solid_Refactoring/src/main/java/Refactored/OrderRepository.java
+/Users/marianacarrenorangel/NetBeansProjects/Solid_Refactoring/src/main/java/Refactored/OrderService.java
+/Users/marianacarrenorangel/NetBeansProjects/Solid_Refactoring/src/main/java/Refactored/StandardDiscount.java
+/Users/marianacarrenorangel/NetBeansProjects/Solid_Refactoring/src/main/java/Refactored/VIPDiscount.java
